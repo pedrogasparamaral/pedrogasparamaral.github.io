@@ -1,0 +1,69 @@
+{
+ "leituras": [
+  {
+   "i": "hume-inducao",
+   "u": "David Hume",
+   "c": [
+    "Conhecimento",
+    "Ciência"
+   ],
+   "t": "Podemos confiar na experiência passada?",
+   "a": "David Hume, Investigação sobre o Entendimento Humano (1748), secção IV, parte II. Tradução do inglês feita para esta ferramenta.",
+   "x": "Todas as inferências a partir da experiência supõem, como seu fundamento, que o futuro será semelhante ao passado e que poderes semelhantes estarão associados a qualidades sensíveis semelhantes. Se houver alguma suspeita de que o curso da natureza possa mudar, e de que o passado possa não servir de regra para o futuro, toda a experiência se torna inútil e não pode dar origem a nenhuma inferência ou conclusão. É, portanto, impossível que argumentos a partir da experiência provem esta semelhança entre o passado e o futuro, | uma vez que todos esses argumentos se fundam na suposição dessa semelhança. Admita-se que o curso das coisas foi, até agora, muito regular: só isso, sem algum novo argumento ou inferência, não prova que o continuará a ser no futuro.\nEm vão pretendes ter aprendido a natureza dos corpos com a tua experiência passada. A sua natureza secreta e, por conseguinte, todos os seus efeitos e influência podem mudar, sem qualquer mudança nas suas qualidades sensíveis. Isto acontece às vezes, e em relação a alguns objetos: porque não poderá acontecer sempre, e em relação a todos os objetos? Que lógica, que processo de argumentação te protege desta suposição?\nA minha prática, dizes tu, refuta as minhas dúvidas. Mas enganas-te quanto ao sentido da minha pergunta. Enquanto agente, estou inteiramente satisfeito a este respeito; | mas, enquanto filósofo, com a sua dose de curiosidade, não direi de ceticismo, quero conhecer o fundamento desta inferência.",
+   "m": {
+    "0": [
+     2
+    ],
+    "1": [
+     2
+    ],
+    "2": [
+     1
+    ],
+    "3": [
+     2
+    ],
+    "4": [
+     1
+    ],
+    "6": [
+     2
+    ],
+    "8": [
+     0
+    ],
+    "9": [
+     5
+    ],
+    "10": [
+     6
+    ],
+    "12": [
+     6,
+     0
+    ]
+   },
+   "n": {
+    "0": "Apresenta o princípio de que dependem todas as inferências a partir da experiência.",
+    "1": "Mostra o que está em jogo: sem essa semelhança, a experiência não justifica conclusão nenhuma.",
+    "2": "É a conclusão. Repara no «portanto».",
+    "3": "«Uma vez que» anuncia uma razão: provar a semelhança pela experiência seria circular.",
+    "4": "Retoma a tese por outras palavras: a regularidade passada, por si só, não chega.",
+    "6": "Se a natureza dos corpos pode mudar sem sinais visíveis, o passado não garante o futuro.",
+    "8": "O problema aparece em forma de pergunta: o que justifica passar do passado para o futuro?",
+    "9": "Hume antecipa o que alguém lhe diria: na prática, tu também confias na experiência.",
+    "10": "Começa a responder: a objeção não percebeu a pergunta.",
+    "12": "Distingue agir de justificar. Também se pode ler como nova formulação do problema."
+   },
+   "h": {
+    "0": "Uma inferência é a passagem de umas ideias para outra que delas se conclui. «Qualidades sensíveis» são as que percebemos pelos sentidos, como a cor ou o sabor.",
+    "11": "«Agente» é aqui quem age, a pessoa na sua vida prática."
+   },
+   "q": [
+    "Explica, por palavras tuas, porque seria circular justificar a indução com a experiência.",
+    "Hume diz que está satisfeito «enquanto agente», mas não «enquanto filósofo». Que diferença faz esta distinção?",
+    "Podemos ter razões para confiar na ciência se Hume estiver certo? Justifica."
+   ]
+  }
+ ]
+}
